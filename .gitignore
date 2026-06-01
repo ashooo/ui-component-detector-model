@@ -1,0 +1,14 @@
+# Virtual environments
+.venv/
+venv/
+
+# Data
+data/raw/
+data/interim/
+data/processed/
+data/
+
+# Datasets
+datasets/
+dataset/
+downloads/
